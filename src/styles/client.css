@@ -1,0 +1,74 @@
+body {
+    font-family: Segoe UI, Roboto, Arial;
+    background: url('https://institucional.ifood.com.br/wp-content/uploads/2024/02/pedido_ifood.webp') no-repeat center/cover;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    width: 420px;
+    max-width: 92%;
+}
+
+h2 {
+    color: #e67e22;
+    margin: 0 0 8px
+}
+
+label {
+    font-size: 13px;
+    color: #666
+}
+
+input,
+select,
+textarea {
+    width: 90%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #eee
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 12px
+}
+
+button {
+    background: #e67e22;
+    color: #fff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+.link {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    color: #666;
+    text-decoration: none
+}
+
+.toast {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #111;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 8px
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script src="../js/client.js" defer></script>
+    <link rel="stylesheet" href="../styles/client.css">
+    <title>Marmita Express - Cliente</title>
+   
+</head>
+
+<body>
+    <div class="card">
+        <h2>Faça seu pedido</h2>
+        <div>
+            <label for="nome">Nome</label>
+            <input id="nome" placeholder="Seu nome" />
+        </div>
+
+        <div style="margin-top:10px">
+            <label for="marmita">Marmita</label>
+            <select id="marmita">
+                <option value="">Selecione</option>
+                <option>Frango com arroz</option>
+                <option>Carne com batata</option>
+                <option>Vegetariana</option>
+            </select>
+        </div>
+
+        <div style="margin-top:10px">
+            <label for="observacao">Observações</label>
+            <textarea id="observacao" placeholder="Ex: sem cebola, separar talheres..."></textarea>
+        </div>
+
+        <div style="margin-top:10px">
+            <label for="phone">Telefone/WhatsApp (opcional)</label>
+            <input id="phone" placeholder="+5511999999999" type="tel" />
+        </div>
+
+        <div style="margin-top:10px">
+            <label for="email">E-mail (opcional)</label>
+            <input id="email" placeholder="seu@exemplo.com" type="email" />
+        </div>
+
+        <div class="actions">
+            <button id="enviar">Enviar pedido</button>
+        </div>
+
+        <a class="link" href="../../index.html">← Voltar</a>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+</body>
+
+</html>

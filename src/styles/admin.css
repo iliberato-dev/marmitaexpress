@@ -1,0 +1,101 @@
+body {
+    font-family: Segoe UI, Roboto, Arial;
+    background: #fff8f0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center
+}
+
+.wrap {
+    width: 880px;
+    max-width: 96%;
+    padding: 6px
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px
+}
+
+.card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06)
+}
+
+.list {
+    margin-top: 12px
+}
+
+.pedido {
+    border-left: 6px solid #e67e22;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    background: #eeeaea42
+}
+
+.meta {
+    color: #666;
+    font-size: 13px
+}
+
+button {
+    background: #e67e22;
+    color: #fff;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.link {
+    color: #666;
+    text-decoration: none;
+    font-size: 13px
+}
+
+.tiny {
+    font-size: 13px;
+    color: #666
+}
+
+.btn-secondary {
+    background: #eee;
+    color: #333
+}
+
+@media (max-width:760px) {
+    .wrap {
+        padding: 0
+    }
+
+    .card {
+        padding: 12px
+    }
+
+    .topbar {
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-start
+    }
+
+    .pedido {
+        margin: 0
+    }
+
+    button {
+        width: 100%;
+        margin: .3rem;
+    }
+}

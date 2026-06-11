@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <script src="../js/admin.js" defer></script>
+  <link rel="stylesheet" href="../styles/admin.css">
+  <title>Marmita Express - Admin</title>
+ 
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="header">
+      <h2 style="margin:0;color:#e67e22">Painel de Pedidos</h2>
+      <a class="link" href="../../index.html">← Voltar</a>
+    </div>
+
+    <div class="card">
+      <div class="topbar">
+        <div class="tiny" id="contador">--</div>
+        <div>
+          <button id="btn-refresh" class="btn-secondary">Atualizar</button>
+        </div>
+      </div>
+
+      <div id="lista" class="list"></div>
+      <div id="empty" class="tiny" style="display:none;margin-top:12px">Nenhum pedido no momento.</div>
+    </div>
+  </div>
+
+</body>
+
+</html>

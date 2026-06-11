@@ -1,0 +1,70 @@
+ :root {
+     --accent: #e67e22;
+     --bg-img: url('https://img0.didiglobal.com/static/soda_public/img_3e3a6fd0378461af1fed3dd155ba7512.jpeg')
+ }
+
+ * {
+     box-sizing: border-box
+ }
+
+ body {
+     font-family: Segoe UI, Roboto, Arial;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     height: 100vh;
+     margin: 0;
+     background: var(--bg-img) no-repeat center/cover
+ }
+
+ .box {
+     background: rgba(1, 10, 35, 0.8);
+     padding: 28px;
+     border-radius: 12px;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+     width: 380px;
+     max-width: 92%;
+     text-align: center
+ }
+
+ h1 {
+     margin: 0 0 6px;
+     color: var(--accent);
+     font-size: 20px
+ }
+
+ p {
+     color: #eee9e9;
+     margin-top: 0;
+     font-size: 14px
+ }
+
+ a {
+     display: inline-block;
+     margin: 10px 6px;
+     padding: 10px 16px;
+     border-radius: 8px;
+     text-decoration: none;
+     color: #fff;
+     background: var(--accent)
+ }
+
+ a.admin {
+     background: #444
+ }
+
+ @media (max-width:420px) {
+     .box {
+         padding: 18px
+     }
+
+     h1 {
+         font-size: 18px
+     }
+
+     a {
+         padding: 10px 12px;
+         margin: 6px 4px;
+         font-size: 14px
+     }
+ }
